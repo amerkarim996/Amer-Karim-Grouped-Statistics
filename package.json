@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-grouped-statistics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grouped statistics by Amer Karim: the mean, the median and the mode from a frequency table with classes, with the median and mode estimated inside their class",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
